@@ -11,4 +11,4 @@ hi, i'm vedant. i design proteins and code cool stuff.
 <a href="https://github.com/vkalipat/lancet-cartridge"><img src="art/lancet.svg" width="49%" alt="lancet cartridge: an open-source $48.58 tube that runs multi-step biochemistry on wax valves"></a>
 <a href="https://github.com/vkalipat/clam-msi"><img src="art/clam-msi.svg" width="49%" alt="clam-msi: reads colorectal pathology slides and predicts MSI-H"></a>
 
-[papercrane](https://papercrane.bio) · [linkedin](https://linkedin.com/in/vedant-kalipatnapu-13b52a309) · [x](https://x.com/VedantK1338206)
+[papercrane](https://papercrane.bio) · [linkedin](https://linkedin.com/in/vedant-kalipatnapu-13b52a309) · [x](https://x.com/vedantkalipat)
