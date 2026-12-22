@@ -4,7 +4,7 @@
   <img src="art/swarm.webp" width="100%" alt="Thousands of dots spell vedant kalipatnapu, then swarm into a protein, a circuit board and a spinning basketball.">
 </picture>
 
-hi, i'm vedant. i design proteins and code cool stuff.
+hi, i'm vedant. i design proteins and make stuff online.
 
 <a href="https://github.com/vkalipat/kiln"><img src="art/kiln.svg" width="49%" alt="kiln: a terminal harness for research and building with teams of agents"></a>
 <a href="https://github.com/vkalipat/raycast-session-limits"><img src="art/session-limits.svg" width="49%" alt="session limits: how much codex and claude code you have left, in raycast"></a>
